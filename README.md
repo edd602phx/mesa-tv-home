@@ -6,11 +6,11 @@ An independent English-language TizenBrew web application designed for Samsung U
 
 1. Extract the ZIP on your computer. Open the extracted folder.
 2. On GitHub, create a new **public** repository named `mesa-tv-home` (do not initialize with README).
-3. Open the repository, choose **uploading an existing file** (or **Add file → Upload files**), and upload the files inside the extracted folder directly. The repository root must contain package.json, index.html, main-101.js, style.css, README.md, and LICENSE. Commit to the default branch.
+3. Open the repository, choose **uploading an existing file** (or **Add file → Upload files**), and upload the files inside the extracted folder directly. The repository root must contain package.json, index-102.html, main-102.js, style.css, README.md, and LICENSE. Commit to the default branch.
 4. Check that package.json is visible on the repository front page, not inside another directory.
 5. Open TizenBrew on your TV. Developer Mode stays ON, and Host PC IP stays 127.0.0.1.
 6. Module Manager → Add GitHub Module → type `YOUR-GITHUB-USERNAME/mesa-tv-home`. Do not include a URL or gh/ prefix.
-7. Return to TizenBrew Home and open **Mesa TV Home (1.0.1)**.
+7. Return to TizenBrew Home and open **Mesa TV Home (1.0.2)**.
 8. Test weather, Settings, TizenTube, one installed streaming app, and HDMI before enabling automatic startup. Approve the Samsung TV remote permission prompt only if it identifies Mesa TV Home and you want to enable the app/HDMI controls.
 
 ## Controls
@@ -36,3 +36,6 @@ This uses conservative ES5 JavaScript and a TizenBrew application manifest. The 
 
 ## Version 1.0.1
 Tries a verified private LAN IPv4 address and loopback for Samsung remote commands. Settings → TV connection lets you enter the TV's current local IP and test authorization. No credentials are sent externally. LAN authorization may still be refused by Samsung, and WSS may fail certificate validation; this update does not bypass certificate checks. Use Samsung Home/Source if the service remains unavailable.
+
+## Version 1.0.2
+Remote-friendly IP keypad with explicit arrow navigation and Save/Cancel, without using the Samsung text keyboard. Settings → TV Connection → Set TV IP address.

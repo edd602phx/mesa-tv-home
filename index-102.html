@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mesa TV Home</title>
+<link rel="stylesheet" href="style.css">
+<style>
+#ipPad{margin:1vh 0}.ip-display{font-size:2.2vw;letter-spacing:.05em;background:#111b24;border:1px solid #728797;border-radius:.6vw;padding:1vh .9vw;min-height:4.5vh;color:#fff;margin-bottom:1vh}.pad-row{display:flex;justify-content:space-between}.pad-row button{flex:1;min-height:4.5vh;margin:.3vh .4vw .3vh 0;text-align:center;line-height:1.2}.pad-row button:last-child{margin-right:0}#dialog .dialog-card{padding:2vw}#dialog .dialog-card p{margin:.7vh 0}.dialog-actions button{min-height:4.8vh}
+</style></head>
+<body class="theme-mesa">
+<div class="shell">
+  <header class="top">
+    <div class="brand"><div class="mark">M</div><div><strong>Mesa</strong><span>TV HOME</span></div></div>
+    <div class="header-actions"><button id="refresh" class="quiet">Refresh weather</button><button id="settings" class="quiet">Settings</button><button id="exit" class="quiet">Exit</button></div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="clock-block"><div id="date">Loading date</div><div class="clock-line"><span id="clock">--:--</span><span id="period"></span></div><div class="location">Las Cruces, New Mexico</div></div>
+      <div id="weather" class="weather"><div class="weather-label">LOCAL WEATHER</div><div id="temperature">--°F</div><div id="conditions">Fetching weather…</div><div id="range"></div><div id="updated"></div></div>
+    </section>
+    <section class="section"><div class="section-head"><h2>Watch</h2><span id="app-status">Choose an app</span></div><div id="apps" class="tile-row"></div></section>
+    <section class="section inputs"><div class="section-head"><h2>Inputs</h2></div><div id="inputs" class="tile-row"></div></section>
+  </main>
+  <main id="preferences" hidden>
+    <div class="section-head"><h1>Make it yours</h1><button id="done" class="quiet">Done</button></div>
+    <div class="pref-scroll">
+      <h2>Appearance</h2><div class="settings-row" id="themes"></div>
+      <div class="settings-row"><button id="clockMode" class="setting">Clock: 12-hour</button><button id="weatherMode" class="setting">Weather: On</button><button id="wallpaper" class="setting">Custom wallpaper URL</button></div>
+      <h2>Streaming apps</h2><div class="settings-row"><button id="scan" class="setting">Scan installed TV apps</button><button id="manual" class="setting">Add app ID manually</button></div><div id="app-options" class="settings-row"></div>
+      <h2>Inputs</h2><div id="input-options" class="settings-row"></div>
+      <h2>TV connection</h2><p id="network-status">Checking local TV address…</p><div class="settings-row"><button id="tvAddress" class="setting">Set TV IP address</button><button id="testRemote" class="setting">Test TV connection</button></div><h2>Startup</h2><p>Enable this module in TizenBrew Autolaunch Settings, then enable Samsung Autorun Last App if available. Test a normal power cycle before relying on it.</p>
+      <div class="settings-row"><button id="reset" class="setting">Restore dashboard defaults</button></div>
+    </div>
+  </main>
+  <footer><span>↑ ↓ ← → Navigate</span><span>OK Select</span><span>Back Return</span><span class="attribution">Weather: Open-Meteo · v1.0.2</span></footer>
+</div>
+<div id="message" role="status" aria-live="polite"></div>
+<div id="dialog" hidden><div class="dialog-card"><h2 id="dialogTitle"></h2><p id="dialogHint"></p><label id="firstLabel" for="first">Value</label><input id="first" type="text" autocomplete="off"><label id="secondLabel" for="second">App ID</label><input id="second" type="text" autocomplete="off"><div id="ipPad" hidden><div id="ipDisplay" class="ip-display" aria-live="polite">Automatic</div>
+<div class="pad-row"><button id="digit1" class="setting">1</button><button id="digit2" class="setting">2</button><button id="digit3" class="setting">3</button><button id="digitBack" class="setting">Backspace</button></div>
+<div class="pad-row"><button id="digit4" class="setting">4</button><button id="digit5" class="setting">5</button><button id="digit6" class="setting">6</button><button id="digitClear" class="setting">Clear</button></div>
+<div class="pad-row"><button id="digit7" class="setting">7</button><button id="digit8" class="setting">8</button><button id="digit9" class="setting">9</button><button id="digitDot" class="setting">.</button></div>
+<div class="pad-row"><button id="digit0" class="setting">0</button></div></div>
+<div class="settings-row dialog-actions"><button id="saveDialog" class="setting">Save</button><button id="cancelDialog" class="setting">Cancel</button></div></div></div>
+<script src="main-102.js"></script>
+</body>
+</html>

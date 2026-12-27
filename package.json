@@ -1,10 +1,10 @@
 {
   "name": "mesa-tv-home",
   "appName": "Mesa TV Home",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "An English TV dashboard with Las Cruces weather, streaming shortcuts and HDMI inputs.",
   "packageType": "app",
-  "appPath": "index.html",
+  "appPath": "index-102.html",
   "keys": [
     "ColorF0Red",
     "ColorF2Yellow"
