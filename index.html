@@ -27,14 +27,14 @@
       <div class="settings-row"><button id="clockMode" class="setting">Clock: 12-hour</button><button id="weatherMode" class="setting">Weather: On</button><button id="wallpaper" class="setting">Custom wallpaper URL</button></div>
       <h2>Streaming apps</h2><div class="settings-row"><button id="scan" class="setting">Scan installed TV apps</button><button id="manual" class="setting">Add app ID manually</button></div><div id="app-options" class="settings-row"></div>
       <h2>Inputs</h2><div id="input-options" class="settings-row"></div>
-      <h2>Startup</h2><p>Enable this module in TizenBrew Autolaunch Settings, then enable Samsung Autorun Last App if available. Test a normal power cycle before relying on it.</p>
+      <h2>TV connection</h2><p id="network-status">Checking local TV address…</p><div class="settings-row"><button id="tvAddress" class="setting">Set TV IP address</button><button id="testRemote" class="setting">Test TV connection</button></div><h2>Startup</h2><p>Enable this module in TizenBrew Autolaunch Settings, then enable Samsung Autorun Last App if available. Test a normal power cycle before relying on it.</p>
       <div class="settings-row"><button id="reset" class="setting">Restore dashboard defaults</button></div>
     </div>
   </main>
-  <footer><span>↑ ↓ ← → Navigate</span><span>OK Select</span><span>Back Return</span><span class="attribution">Weather: Open-Meteo</span></footer>
+  <footer><span>↑ ↓ ← → Navigate</span><span>OK Select</span><span>Back Return</span><span class="attribution">Weather: Open-Meteo · v1.0.1</span></footer>
 </div>
 <div id="message" role="status" aria-live="polite"></div>
 <div id="dialog" hidden><div class="dialog-card"><h2 id="dialogTitle"></h2><p id="dialogHint"></p><label id="firstLabel" for="first">Value</label><input id="first" type="text" autocomplete="off"><label id="secondLabel" for="second">App ID</label><input id="second" type="text" autocomplete="off"><div class="settings-row"><button id="saveDialog" class="setting">Save</button><button id="cancelDialog" class="setting">Cancel</button></div></div></div>
-<script src="main.js"></script>
+<script src="main-101.js"></script>
 </body>
 </html>

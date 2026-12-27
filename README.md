@@ -6,11 +6,11 @@ An independent English-language TizenBrew web application designed for Samsung U
 
 1. Extract the ZIP on your computer. Open the extracted folder.
 2. On GitHub, create a new **public** repository named `mesa-tv-home` (do not initialize with README).
-3. Open the repository, choose **uploading an existing file** (or **Add file → Upload files**), and upload the files inside the extracted folder directly. The repository root must contain package.json, index.html, main.js, style.css, README.md, and LICENSE. Commit to the default branch.
+3. Open the repository, choose **uploading an existing file** (or **Add file → Upload files**), and upload the files inside the extracted folder directly. The repository root must contain package.json, index.html, main-101.js, style.css, README.md, and LICENSE. Commit to the default branch.
 4. Check that package.json is visible on the repository front page, not inside another directory.
 5. Open TizenBrew on your TV. Developer Mode stays ON, and Host PC IP stays 127.0.0.1.
 6. Module Manager → Add GitHub Module → type `YOUR-GITHUB-USERNAME/mesa-tv-home`. Do not include a URL or gh/ prefix.
-7. Return to TizenBrew Home and open **Mesa TV Home (1.0.0)**.
+7. Return to TizenBrew Home and open **Mesa TV Home (1.0.1)**.
 8. Test weather, Settings, TizenTube, one installed streaming app, and HDMI before enabling automatic startup. Approve the Samsung TV remote permission prompt only if it identifies Mesa TV Home and you want to enable the app/HDMI controls.
 
 ## Controls
@@ -33,3 +33,6 @@ With the ZIP extracted, open PowerShell in that folder and run `py -m http.serve
 ## Compatibility and rollback
 
 This uses conservative ES5 JavaScript and a TizenBrew application manifest. The package and mock UI logic were checked, but the physical UN65NU7200 and actual app launches/input switches/automatic startup have not been verified. App IDs are representative and vary by region, app version, and model. The TizenBrew and Samsung loopback commands are best-effort; Samsung may deny access. The module does not install streaming apps, change subscriptions, modify protected files, or require root. If something does not work, use Samsung Home/Source or TizenBrew's own module home, and leave autolaunch disabled. Remove only Mesa TV Home in Module Manager to roll back. Your existing Dutch dashboard remains separate.
+
+## Version 1.0.1
+Tries a verified private LAN IPv4 address and loopback for Samsung remote commands. Settings → TV connection lets you enter the TV's current local IP and test authorization. No credentials are sent externally. LAN authorization may still be refused by Samsung, and WSS may fail certificate validation; this update does not bypass certificate checks. Use Samsung Home/Source if the service remains unavailable.
